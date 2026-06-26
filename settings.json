@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Play_MKPLAYZ_fun.aternos.me",
-    "port": 15628,
+    "ip": "test067.play.hosting",
+    "port": 57781,
     "version": "1.20.1",
     "try-creative": false
   },
